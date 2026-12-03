@@ -533,12 +533,8 @@ function releasedMouse() {
 			if (untrackerID == -1) {
 				untrackerID = setInterval(untrackMouse, 20);
 			}
-			let eyetracking = spineData.state.setAnimation(1, 'LookEnd_01_M', false);
-			let eyetracking2 = spineData.state.setAnimation(2, 'LookEnd_01_A', false);
-			eyetracking.mixDuration = 0;
-			eyetracking2.mixDuration = 0;
-			spineData.state.addEmptyAnimation(1, 0.5, 0);
-			spineData.state.addEmptyAnimation(2, 0.5, 0);
+			spineData.state.setEmptyAnimation(1, 0.5);
+			spineData.state.setEmptyAnimation(2, 0.5);
 			break;
 		case 4:
 			// 手部跟随结束 - 根据长按时间决定动画播放
