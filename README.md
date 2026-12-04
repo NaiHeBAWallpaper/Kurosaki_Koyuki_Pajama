@@ -1,3 +1,5 @@
+![Kurosaki Koyuki (Pajama) wallpaper preview](assets/loading.jpg)
+
 # Kurosaki Koyuki (Pajama)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
